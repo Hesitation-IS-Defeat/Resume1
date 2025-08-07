@@ -1,0 +1,328 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Resume</title>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script&family=Playfair+Display&family=Lora&display=swap" rel="stylesheet">
+
+
+  <style>
+    body {
+       
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #da9da4, #e597aa, #eea5c7);
+    }
+
+    .container {
+      display: flex;
+      max-width: 1000px;
+      margin: 30px auto;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+    }
+
+   
+    .sidebar {
+      background-color: #ca434a; 
+      color: #4a4a4a;
+      padding: 30px 20px;
+      width: 35%;
+      text-align: center;
+    }
+
+    .sidebar img {
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 20px;
+      border: 4px solid white;
+    }
+
+    .sidebar h2 {
+      font-size: 20px;
+      margin-bottom: 5px;
+    }
+
+    .sidebar .title {
+      font-size: 14px;
+      margin-bottom: 20px;
+      font-weight: lighter;
+    }
+
+    .sidebar h3 {
+      margin-top: 20px;
+      font-size: 16px;
+      border-bottom: 1px solid #ccc;
+      padding-bottom: 5px;
+    }
+
+    .sidebar ul {
+      list-style: none;
+      text-align: left;
+      padding-left: 10px;
+      margin-top: 10px;
+    }
+
+    .sidebar ul li {
+      margin: 6px 0;
+      font-family: 'Lora', serif;
+      font-size: 16px;
+      color: #000000;
+      line-height: 1.6;
+    }
+
+    .photo-style {
+      width: 250px;
+      height: auto;
+      border-radius: 12px; 
+      border: 3px solid #000000; 
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12); 
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    .photo-style:hover {
+      transform: scale(1.05);
+      box-shadow: 0 12px 28px rgba(28, 24, 32, 0.4); 
+    }
+
+
+    h1 {
+      font-family: 'Dancing Script', cursive;
+      font-size: 36px;
+      color: #000000;
+    }
+
+    h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 24px;
+      color: #000000;
+    }
+
+    p {
+      font-family: 'Lora', serif;
+      font-size: 16px;
+      color: #000000;
+      line-height: 1.6;
+    }
+ 
+    a {
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .email {
+      color: #000000;
+       font-weight: bold;
+      font-style: italic;
+    }
+
+    .email:hover {
+      background-color: #ffffff;
+      color: #000000;
+      padding: 2px 6px;
+      border-radius: 6px;
+     
+    }
+
+    .facebook {
+      color: #000000;
+      font-weight: bold;
+      font-style: italic;
+    }
+
+    .facebook:hover {
+      background-color: #ffffff;
+      color: #000000;
+      padding: 2px 6px;
+      border-radius: 6px;
+    }
+
+    .IG {
+      color: #000000;
+      font-style: italic;
+      font-weight: bold;
+    }
+
+    .IG:hover {
+      background-color: #ffffff;
+      color: #000000;
+      padding: 2px 6px;
+      border-radius: 6px;
+    }
+
+   
+    .main {
+      background-color: #ffffff;
+      padding: 30px;
+      width: 65%;
+    }
+
+    .main h2 {
+      color: #000000;
+      margin-bottom: 10px;
+    }
+
+    .main section {
+      margin-bottom: 25px;
+    }
+
+    .main ul {
+      list-style-type: none;
+      padding-left: 0;
+    }
+
+    .main li {
+      margin-bottom: 10px;
+      font-family: 'Lora', serif;
+      font-size: 16px;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    .location {
+      color: #000000;
+      font-weight: bold;
+       font-weight: bold;
+      font-style: italic;
+    }
+
+    .location:hover {
+      background-color: #f5eef8;
+      color: #000000;
+      padding: 2px 6px;
+      border-radius: 6px;
+     
+    }
+   
+    .gif-box {
+      width: 240px;
+      height: auto;
+      border: 2px solid #ad12124d; 
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+      margin-top: 20px;
+      transition: transform 0.3s ease;
+    }
+
+    .gif-box:hover {
+      transform: scale(1.05);
+    }
+
+   .gif-button-container {
+      display: flex;
+      align-items: center;
+      gap: 20px; 
+      margin-top: 20px;
+    }
+
+    .gif-style {
+      width: 250px;
+      height: auto;
+      border: 3px solid #e6d8ff;        
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15); 
+      border-radius: 8px;     
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .gif-style:hover {
+      transform: scale(1.03);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25); 
+    }
+
+
+    .fancy-button {
+      padding: 12px 24px;
+      background: linear-gradient(90deg, #c8e8ff, #e3d7ff);
+      color: #333;
+      text-decoration: none;
+      border-radius: 20px;
+      font-weight: bold;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      transition: 0.3s;
+    }
+
+    .fancy-button:hover {
+      background: linear-gradient(90deg, #b2e4fa, #d9c6ff);
+      transform: scale(1.05);
+    }
+
+
+
+
+
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="sidebar">
+      <img src="Assets/Yuzuha.jpg" alt="Daniel Picture :>" class="photo-style">
+      <h2>Daniel V. Narciso</h2>
+      <p class="title">3D Modeler</p>
+
+      <h3>CONTACT INFO</h3>
+      <ul>
+        <li>📞: <a href="tel:+63 920 789 7244" class="email" target="_blank">+63 920 789 7244</a></li>
+        <li>📧: <a href="mailto:danielnarciso044@gmail.com" class="email" target="_blank">danielnarciso044@gmail.com</a></li>
+        <li>📍: <a href="https://maps.app.goo.gl/f5jTF65HJU447VtGA" class="location" target="_blank">Banaba, Dapdap, Bamban, Tarlac</a></li>
+        <li>📘: <a href="https://www.facebook.com/daniel.narciso.752/" class="facebook" target="_blank">fb: Daniel Narcsio></li>
+      </ul>
+
+      <h3>HOBBIES</h3>
+      <ul>
+        <li>Gaming</li>
+        <li>Music</li>
+        <li>Violin</li>
+        <li>Watching Animes/Reading Novels/Books</li>
+      </ul>
+      <img src="https://media.tenor.com/ydHBLRiGH0oAAAAM/yuzuha-yuzuha-ukinami.gif" alt="Yuzuha" class="gif-box">
+
+
+    </div>
+
+    <div class="main">
+      <section class="about">
+        <h2>About Me</h2>
+        <p>
+            Daniel Narciso is the name... ehe, I am a IT Student  and I go to DCT a private school, i like designing and graphic models, Specially 3D, I dream of being a 3D Modeler in a Big Gaming company or A movie company
+        </p>
+          
+      </section>
+
+      <hr>
+
+      <section class="education">
+        <h2>Education</h2>
+        <ul>
+          <li><strong>Elementary:</strong> Banaba Elementary School</li>
+          <li><strong>High School:</strong> Dapdap High School</li>
+          <li><strong>Senior High:</strong> Dapdap Senior High School</li>
+          <li><strong>College:</strong> Dominican College of Tarlac</li>
+        </ul>
+      </section>
+
+      <hr>
+
+      <section class="skills">
+        <h2>Skills</h2>
+        <p>• Photoshop • Figma • Blender • Canva •</p>
+
+        <hr>
+
+      <section class="project and experience"></section>
+    
+        <h2>Project and Experience</h2>
+        <p> Best Experience so far is Our Sad, We develop a game, learn anything can be done with the right motivation and proper team. thou we got rejected, we learn that we shouldnt let our guard down on capstone, also experience on other Programming Language, Like Dart, Lua, Phyton, Html, etc</p>
+      </section>
+    </div>
+  </div>
+</body>
+</html>
